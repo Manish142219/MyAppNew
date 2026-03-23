@@ -1,0 +1,77 @@
+.app-container {
+  max-width: 400px;
+  margin: auto;
+  background: #f3f4f6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.header {
+  background: #2f2f3a;
+  color: white;
+  padding: 16px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Content */
+.content {
+  padding: 16px;
+  flex: 1;
+}
+
+/* Info Card */
+.info-card {
+  background: #fff;
+  padding: 14px;
+  border-radius: 12px;
+  margin-top: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  color: #555;
+}
+
+.info-card span {
+  font-weight: 600;
+}
+
+/* Scan Button */
+.scan-section {
+  display: flex;
+  justify-content: center;
+  padding: 16px;
+}
+
+.scan-btn {
+  background: #4b4b55;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 30px;
+  border: none;
+  font-size: 16px;
+}
+
+/* Bottom Nav */
+.bottom-nav {
+  display: flex;
+  justify-content: space-around;
+  background: #fff;
+  padding: 10px 0;
+  border-top: 1px solid #ddd;
+}
+
+.nav-item {
+  text-align: center;
+  font-size: 12px;
+  color: #777;
+}
+
+.nav-item.active {
+  color: #e63946;
+  font-weight: bold;
+}
+
+body {
+  background: red !important;
+}

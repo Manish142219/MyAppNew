@@ -1,0 +1,48 @@
+<div class="app-container">
+
+  <!-- Header -->
+  <div class="header">
+    ANR HR+
+  </div>
+
+  <!-- Content -->
+  <div class="content">
+
+    <app-profile-card></app-profile-card>
+
+    <!-- Static Food Info -->
+    <div class="info-card">
+      Today's Food Choice: <span>REGULAR</span>
+    </div>
+
+    <!-- Dynamic Card -->
+    <app-food-card [showCard]="isScanned"></app-food-card>
+
+  </div>
+
+  <!-- Scan Button -->
+  <div class="scan-section">
+    <button (click)="onScanClick()" class="scan-btn">
+      📷 Scan QR
+    </button>
+  </div>
+
+  <!-- Bottom Nav -->
+  <div class="bottom-nav">
+    <div class="nav-item">
+      📅
+      <p>Timesheet</p>
+    </div>
+
+    <div class="nav-item active">
+      🍽️
+      <p>Meals</p>
+    </div>
+
+    <div class="nav-item">
+      👤
+      <p>Account</p>
+    </div>
+  </div>
+
+</div>

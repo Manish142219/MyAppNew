@@ -1,0 +1,24 @@
+.food-card {
+  background: #3da5d9;
+  color: white;
+  margin-top: 16px;
+  padding: 20px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.food-icon {
+  width: 50px;
+  margin-bottom: 10px;
+}
+
+.food-time {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.divider {
+  margin: 0 10px;
+  color: #ffb3b3;
+}
